@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Raw data
+data/raw/*.csv
+
+# Generated split DataFrames (large; regenerate by running Notebook 1)
+data/processed/*.pkl
+
+# Temporary files
+*.tmp
+*.log

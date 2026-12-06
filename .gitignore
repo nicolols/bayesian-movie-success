@@ -18,8 +18,9 @@ Thumbs.db
 # Raw data
 data/raw/*.csv
 
-# Generated split DataFrames (large; regenerate by running Notebook 1)
-data/processed/*.pkl
+# Generated data and model artifacts (regenerate by running Notebooks 1 and 2)
+data/processed/*
+!data/processed/README.md
 
 # Temporary files
 *.tmp
